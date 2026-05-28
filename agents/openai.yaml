@@ -1,0 +1,8 @@
+interface:
+  display_name: "Shorts Planner"
+  short_description: "Hook-first short video scene planning"
+  brand_color: "#E11D48"
+  default_prompt: "Use $shorts-planner to turn my rough topic into a hook-first scene plan with captions and a strong ending."
+
+policy:
+  allow_implicit_invocation: true
